@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use BioReverse AI in research, please cite it using this metadata."
+title: "BioReverse AI"
+version: "0.1.0"
+date-released: "2027-01-01"
+license: Apache-2.0
+abstract: >-
+  An evidence-first, reproducible computational biology and multi-agent research
+  intelligence prototype with provenance tracking, statistical analysis,
+  evidence scoring, and human-in-the-loop governance.
+keywords:
+  - bioinformatics
+  - scientific-discovery
+  - reproducibility
+  - androgenetic-alopecia
+  - knowledge-graph
+authors:
+  - name: "BioReverse AI Contributors"
